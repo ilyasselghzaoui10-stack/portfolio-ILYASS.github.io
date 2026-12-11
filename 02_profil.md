@@ -53,6 +53,6 @@ CATIA V5 · SolidWorks · RDM7 · MATLAB · Python (Streamlit, pandas, NumPy, Sc
 ## Contact (section « Contact » + pied de page)
 - Email : ilyasselghzaoui10@gmail.com
 - LinkedIn : https://linkedin.com/in/ilyass-el-ghzaoui
-- GitHub : https://github.com/VOTRE_USERNAME   ← à remplacer
+- GitHub : https://github.com/ilyasselghzaoui10-stack   ← à remplacer
 - Téléphone : +212 6 41 78 66 47   ← à afficher seulement si Ilyass le souhaite (site public)
 - Bouton « Télécharger mon CV » → `assets/CV_Ilyass_Elghzaoui.pdf` (à ajouter par Ilyass)

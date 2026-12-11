@@ -9,7 +9,7 @@
 
 ## 1. ⭐ Calculateur de Fiabilité Industrielle (application Python)
 **Tags** : Python · Streamlit · Fiabilité · Weibull · GMAO · EN 13306
-**Liens** : [Code sur GitHub](https://github.com/VOTRE_USERNAME/app-fiabilite) · Démo en ligne : *(optionnel, voir 05_guide)*
+**Liens** : [Code sur GitHub](https://github.com/ilyasselghzaoui10-stack/app-fiabilite) · Démo en ligne : *(optionnel, voir 05_guide)*
 **Image principale** : `images/app/app-equipement.jpg` — autres : `app-systeme.jpg`, `app-import-gmao.jpg`
 
 **Résumé (carte)**
